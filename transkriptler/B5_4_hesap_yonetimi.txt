@@ -1,0 +1,29 @@
+Changed database context to 'master'.
+Changed database context to 'HR'.
+5.1 OK: app_user olusturuldu (en az yetki).
+Changed database context to 'master'.
+login_adi sysadmin_mi parola_politikasi
+--------- ----------- -----------------
+app_user 0 1
+
+(1 rows affected)
+5.3 OK: ayrilan_personel ENGELLENDI.
+name is_disabled
+---- -----------
+app_user 0
+ayrilan_personel 1
+
+(2 rows affected)
+name is_disabled parola_politikasi hatali_giris parola_son_degisim
+---- ----------- ----------------- ------------ ------------------
+sa 0 1 0 2026-12-31 02:09:11.170
+
+(1 rows affected)
+sysadmin_uyeleri
+----------------
+sa
+BUILTIN\Administrators
+NT AUTHORITY\NETWORK SERVICE
+
+(3 rows affected)
+5.4 OK: sa sifresi guclendirildi.

@@ -1,0 +1,14 @@
+Changed database context to 'master'.
+Configuration option 'show advanced options' changed from 1 to 1. Run the RECONFIGURE statement to install.
+Configuration option 'Database Mail XPs' changed from 0 to 1. Run the RECONFIGURE statement to install.
+Mail (Id: 1) queued.
+mailitem_id recipients subject sent_status sent_date
+----------- ---------- ------- ----------- ---------
+1 admin@lab.local SALDIRI UYARISI - Brute Force Tespit Edildi sent 2026-12-31 02:13:33.000
+
+(1 rows affected)
+log_id event_type description log_date
+------ ---------- ----------- --------
+1 information DatabaseMail process is started 2026-12-31 02:13:32.850
+
+(1 rows affected)

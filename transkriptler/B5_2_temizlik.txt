@@ -1,0 +1,5 @@
+>>> Backdoor login (hacker) SILINDI.
+name sysadmin_mi
+---- -----------
+
+(0 rows affected)

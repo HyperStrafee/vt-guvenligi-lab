@@ -1,0 +1,9 @@
+[FTP] 127.0.0.1:21 dinleniyor, drop: /root/lab/host/EXFIL_DROP
+[I 2026-12-31 02:11:21] concurrency model: async
+[I 2026-12-31 02:11:21] masquerade (NAT) address: None
+[I 2026-12-31 02:11:21] passive ports: 60000->60009
+[I 2026-12-31 02:11:21] >>> starting FTP server on 127.0.0.1:21, pid=473 <<<
+[I 2026-12-31 02:11:23] 127.0.0.1:56276-[] FTP session opened (connect)
+[I 2026-12-31 02:11:23] 127.0.0.1:56276-[hacker] USER 'hacker' logged in.
+[I 2026-12-31 02:11:23] 127.0.0.1:56276-[hacker] STOR /root/lab/host/EXFIL_DROP/HR.bak completed=1 bytes=3234304 seconds=0.002
+[I 2026-12-31 02:11:23] 127.0.0.1:56276-[hacker] FTP session closed (disconnect).

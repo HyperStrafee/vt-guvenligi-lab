@@ -1,0 +1,3 @@
+Processed 384 pages for database 'HR', file 'HR' on file 1.
+Processed 1 pages for database 'HR', file 'HR_log' on file 1.
+BACKUP DATABASE successfully processed 385 pages in 0.133 seconds (22.567 MB/sec).

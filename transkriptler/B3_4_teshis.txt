@@ -1,0 +1,13 @@
+Changed database context to 'master'.
+
+(643 rows affected)
+Son2DkHataliGiris
+-----------------
+250
+
+(1 rows affected)
+Adet Mesaj
+---- -----
+250 Login failed for user 'sa'. Reason: Password did not match that for the login provided. [CLIENT: 127.0.0.1]
+
+(1 rows affected)

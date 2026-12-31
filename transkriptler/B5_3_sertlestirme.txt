@@ -1,0 +1,5 @@
+Configuration option 'show advanced options' changed from 1 to 1. Run the RECONFIGURE statement to install.
+Msg 15392, Level 16, State 2, Server DESKTOP-HMHS642, Procedure sp_configure, Line 177
+The specified option 'xp_cmdshell' is not supported by this edition of SQL Server and cannot be changed using sp_configure.
+Msg 15392, Level 16, State 2, Server DESKTOP-HMHS642, Procedure sp_configure, Line 177
+The specified option 'Ole Automation Procedures' is not supported by this edition of SQL Server and cannot be changed using sp_configure.

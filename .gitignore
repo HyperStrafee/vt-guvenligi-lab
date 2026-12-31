@@ -1,0 +1,7 @@
+# LibreOffice / Office gecici kilit dosyalari
+.~lock.*#
+
+# Isletim sistemi artiklari
+Thumbs.db
+desktop.ini
+.DS_Store

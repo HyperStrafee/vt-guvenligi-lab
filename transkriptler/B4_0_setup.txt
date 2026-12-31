@@ -1,0 +1,2 @@
+Changed database context to 'HR'.
+Hazir: HR veritabani + SUGGESTION tablosu olusturuldu. sa sifresi artik: Password1

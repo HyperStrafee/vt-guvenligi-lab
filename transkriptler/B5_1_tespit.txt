@@ -1,0 +1,9 @@
+login_adi tur devre_disi sysadmin_mi olusturulma
+--------- --- ---------- ----------- -----------
+hacker SQL_LOGIN 0 1 2026-12-31 02:09:11.183
+NT AUTHORITY\SYSTEM WINDOWS_LOGIN 0 1 2026-12-31 02:04:25.570
+NT AUTHORITY\NETWORK SERVICE WINDOWS_LOGIN 0 1 2026-12-31 02:04:25.570
+BUILTIN\Administrators WINDOWS_GROUP 0 1 2026-12-02 23:12:08.767
+sa SQL_LOGIN 0 1 2003-04-08 09:10:35.460
+
+(5 rows affected)
